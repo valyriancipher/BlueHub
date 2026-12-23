@@ -1,0 +1,23 @@
+# Virtual environments & local runtimes
+.venv/
+.python/
+.tools/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local Windows shortcuts & generated EQ profiles
+*.lnk
+eq_profiles/
+
+# IDE & OS files
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+Microsoft/

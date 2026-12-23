@@ -1,0 +1,13 @@
+PySide6>=6.7.0
+qasync>=0.27.1
+bleak>=0.22.2
+pycaw>=20240210
+comtypes>=1.4.0
+winotify>=1.1.0
+winrt-runtime>=2.1.0
+winrt-Windows.Devices.Bluetooth>=2.1.0
+winrt-Windows.Devices.Bluetooth.GenericAttributeProfile>=2.1.0
+winrt-Windows.Devices.Enumeration>=2.1.0
+winrt-Windows.Foundation>=2.1.0
+winrt-Windows.Foundation.Collections>=2.1.0
+winrt-Windows.Storage.Streams>=2.1.0
