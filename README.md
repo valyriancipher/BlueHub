@@ -45,15 +45,19 @@ BlueHub/
 ## Quick Start (Windows 11)
 
 ```powershell
-# 1. Create and activate a virtual environment (Python 3.11+)
+# 1. Clone the repository
+git clone https://github.com/valyriancipher/BlueHub.git
+cd BlueHub
+
+# 2. Create and activate a virtual environment (Python 3.11+)
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 
-# 2. Install dependencies
+# 3. Install dependencies
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 
-# 3. Launch BlueHub
+# 4. Launch BlueHub
 python main.py
 ```
 
